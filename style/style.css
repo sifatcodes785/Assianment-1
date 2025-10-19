@@ -1,0 +1,161 @@
+header {
+  background-image: url("../assets/Hero-bg.png");
+  width: 1440px;
+  height: 652px;
+  background-size: cover;
+  background-position: center;
+  margin: 0px 200px 0px 200px;
+}
+.cover {
+  text-align: center;
+}
+h1 {
+  font-family: Azeret Mono;
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 68px;
+  letter-spacing: 0%;
+}
+p {
+  opacity: 0.7;
+  color: rgb(13, 19, 33);
+  font-family: Azeret Mono;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  letter-spacing: 0%;
+}
+.Contact {
+  color: rgb(255, 255, 255);
+  font-family: Azeret Mono;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 23px;
+  letter-spacing: 0%;
+  width: 244px;
+  height: 65px;
+  background-color: rgb(13, 19, 33);
+}
+.main {
+  background-color: rgba(13, 19, 33, 0.02);
+  padding: 80px;
+}
+.tittle {
+  color: rgb(13, 19, 33);
+  font-family: Azeret Mono;
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 37px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+.description {
+  color: rgb(13, 19, 33);
+  font-family: Azeret Mono;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+.part {
+  display: flex;
+  justify-content: space-between;
+}
+.learn {
+  color: rgb(13, 19, 33);
+  font-family: Azeret Mono;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 23px;
+  letter-spacing: 0%;
+  text-align: center;
+  box-sizing: border-box;
+  border: 1px solid rgb(13, 19, 33);
+  opacity: 0.7;
+}
+.part {
+  background-color: rgb(255, 255, 255);
+}
+.part-1 {
+  display: flex;
+  justify-content: space-between;
+}
+.learn-1 {
+  color: rgb(13, 19, 33);
+  font-family: Azeret Mono;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 23px;
+  letter-spacing: 0%;
+  text-align: center;
+  box-sizing: border-box;
+  border: 1px solid rgb(13, 19, 33);
+  opacity: 0.7;
+}
+.part-1 {
+  background-color: rgb(255, 255, 255);
+}
+.part-2 {
+  display: flex;
+  justify-content: space-between;
+}
+.learn-2 {
+  color: rgb(13, 19, 33);
+  font-family: Azeret Mono;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 23px;
+  letter-spacing: 0%;
+  text-align: center;
+  box-sizing: border-box;
+  border: 1px solid rgb(13, 19, 33);
+  opacity: 0.7;
+}
+.part-2 {
+  background-color: rgb(255, 255, 255);
+}
+.Developer {
+  text-align: center;
+}
+iframe {
+  width: 1440px;
+  height: 952px;
+}
+.skills {
+  display: flex;
+  gap: 20px;
+}
+.html {
+  padding: 100px;
+  background-color: rgba(0, 76, 232, 0.05);
+}
+.css {
+  padding: 100px;
+  background-color: rgba(255, 223, 0, 0.05);
+}
+.jab {
+  padding: 100px;
+  background-color: rgba(255, 76, 30, 0.05);
+}
+.last {
+  text-align: center;
+  background-image: url("../assets/handshake.jpg");
+  height: 313px;
+}
+input {
+  box-sizing: border-box;
+  border: 1px solid rgba(13, 19, 33, 0.15);
+  border-radius: 8px;
+
+  background: rgb(255, 255, 255);
+  width: 547px;
+  height: 57px;
+}
+.Submit {
+  border-radius: 8px;
+
+  background: rgb(255, 255, 255);
+  width: 120px;
+  height: 57px;
+}
